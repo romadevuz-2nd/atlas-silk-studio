@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090916">
+  <meta name="description" content="Marg‘ilon ipak dizayn studiyasi. Ipak tolasidan atlas naqshigacha. Anor, Tun va Tong matolari.">
+  <title>ATLAS — Marg‘ilon ipak dizayn studiyasi</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" as="font" href="/cormorant.ttf" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <section id="jarayon" aria-label="Atlasning yaratilishi">
+    <div class="stage">
+      <canvas aria-hidden="true"></canvas>
+      <header>
+        <a class="brand" href="#jarayon" aria-label="Bosh sahifa"><img src="/mark.svg" width="43" height="50" alt=""></a>
+        <button id="menu" aria-controls="links" aria-expanded="false">Menyu <i></i></button>
+        <nav id="links" hidden aria-label="Asosiy menyu">
+          <a href="#tola">Tola</a><a href="#toqilish">To‘qilish</a>
+          <a href="#naqsh">Naqsh</a><a href="#kolleksiya">Kolleksiya</a>
+        </nav>
+      </header>
+      <div class="intro">
+        <h1>ATLAS</h1>
+        <p>Marg‘ilon ipak dizayn studiyasi</p>
+        <a class="cta" href="#kolleksiya">Kolleksiyani ko‘rish
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 6L20 18M8 20L20 18L18 6"/></svg>
+        </a>
+      </div>
+      <div class="steps">
+        <nav aria-label="Bosqichlar">
+          <a href="#tola" aria-current="step"><small>01</small>Tola</a>
+          <a href="#toqilish"><small>02</small>To‘qilish</a>
+          <a href="#naqsh"><small>03</small>Naqsh</a>
+        </nav>
+        <button class="next" aria-label="Keyingi bosqich"><span>Pastga suring</span>
+          <svg width="46" height="46" viewBox="0 0 46 46" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="23" cy="23" r="22" opacity=".5"/><path d="M23 13v20m-7-7 7 7 7-7"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="chapters">
+      <section id="tola"><h2>Tola</h2><p>Ipak tolalari birlashib, mayin ipga aylanadi.</p></section>
+      <section id="toqilish"><h2>To‘qilish</h2><p>Arqoq ipi tanda iplari orasidan navbatma-navbat o‘tadi.</p></section>
+      <section id="naqsh"><h2>Naqsh</h2><p>Rangli iplar birlashib, anor naqshini hosil qiladi.</p></section>
+    </div>
+  </section>
+  <section id="kolleksiya" tabindex="-1">
+    <h2>Kolleksiya</h2>
+    <div class="grid">
+      <article><button aria-label="Anor matosini kattalashtirib ko‘rish"><img src="/anor.webp" width="1122" height="1402" alt="Qizil va sutrang anor naqshli atlas"></button>
+        <h3>Anor</h3><p>Anor qizili sutrang naqshlar bilan uyg‘unlashadi.</p></article>
+      <article><button aria-label="Tun matosini kattalashtirib ko‘rish"><img src="/tun.webp" width="1122" height="1402" alt="Kumushrang yulduzli to‘q ko‘k atlas"></button>
+        <h3>Tun</h3><p>To‘q ko‘k zaminda kumushrang yulduzlar yaltiraydi.</p></article>
+      <article><button aria-label="Tong matosini kattalashtirib ko‘rish"><img src="/tong.webp" width="1122" height="1402" alt="Och oltin va shaftoli rangidagi atlas"></button>
+        <h3>Tong</h3><p>Och oltin tuslari mayin shaftoli rangiga o‘tadi.</p></article>
+    </div>
+    <footer>ATLAS <a href="#jarayon">Boshiga qaytish ↑</a></footer>
+  </section>
+</main>
+<dialog aria-labelledby="design">
+  <div><h3 id="design"></h3><button autofocus>Yopish <span aria-hidden="true">×</span></button></div>
+  <div class="detail"><button aria-label="Naqshni yaqinroq ko‘rish" aria-pressed="false"><img alt=""></button></div>
+</dialog>
+<script type="module" src="/main.js"></script>
+</body></html>
